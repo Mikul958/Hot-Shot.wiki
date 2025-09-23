@@ -1,1 +1,1 @@
-a
+Detail the Team Tasks, Programming Tasks, Art Tasks, and Testing Tasks, and the week it must be completed. 
