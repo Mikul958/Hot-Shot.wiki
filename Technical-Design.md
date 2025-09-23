@@ -1,5 +1,5 @@
 ## Platform, Game Engine, & Softwares
-<windows 10+, unity, etc>
+windows 10+, unity, etc
 ## Scene State Diagram
 Include images of the Scene State Diagrams with the states and transitions clearly labeled.
 ## Game Object & Component Diagrams
