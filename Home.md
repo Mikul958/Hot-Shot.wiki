@@ -1,1 +1,3 @@
-this is the title page lol
+Hot Shot
+M&N
+Michael Pikula and Nolan Lamb
