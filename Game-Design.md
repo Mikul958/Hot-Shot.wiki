@@ -17,7 +17,14 @@ The player interacts with the game by clicking on the ball and dragging in a dir
 Aside from the initial hit on each stroke, the player cannot continue to influence the movement of the ball, so they must commit to the direction their ball will go once hit.
 
 ### Objectives & Outcome
-`Describe how a player can either win or lose.`
+The game is split into levels, and each level has an assigned par value based on the length and difficulty. Each time the player hits the ball, their stroke count goes up, and if the player takes more than 4 strokes above par to finish the level, they lose the level and must restart it from the beginning.
+
+If the player is able to beat the level in 3 strokes above par (a "triple bogey") or less, they win the level, and are allowed to progress to the next level. Once a level is beaten, the next level is unlocked, and all progress is saved across sections.
+
+On top of this, the player is able to earn up to three stars on each level. Stars are not necessary for progression, but they are there as an additional goal for the player and may unlock extra bonuses. The conditions for each star in each level are as follows:
+- One star for making par
+- One star for making birdie (1 below par)
+- One star for making par within a level-specific time limit
 
 ### Menus and Interfaces
 `Include images of the interfaces and reference them in the text.`
