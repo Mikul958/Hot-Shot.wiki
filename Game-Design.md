@@ -1,4 +1,5 @@
 ## Overview
+
 ### Game Concepts
 `Mention both Formal and Dramatic Elements abstractly.`
 
@@ -8,9 +9,12 @@
 `Find related games. Describe how the games mentioned relate. Include images of related games and reference them in the text.`
 
 ## Gameplay Features & Mechanics
+
 ### Interactions and Rules
 `Describe how the player interacts with the game and their limitations.`
+
 ### Objectives & Outcome
 `Describe how a player can either win or lose.`
+
 ### Menus and Interfaces
 `Include images of the interfaces and reference them in the text.`
