@@ -8,6 +8,14 @@
 
 `Find related games. Describe how the games mentioned relate. Include images of related games and reference them in the text.`
 golf with your friends, webkinz mini golf, gamepigeon?
+A closely related game would be Mini Golf a messaging mobile mini game under Game Pidgeon. 'game name' would follow a similar structure and game loop of Game Pidgeon's Mini Golf but we plan on fleshing out the game components and visual design to bring a more playful and entertaining environment more so matching the level of Golf with Friends. Golf with Friends is a 3D mini golf game with much more customization and game loop features which we hope to bring into a 2D environment. 
+
+Image below depicts Game Pidgeon's Mini Golf
+<img width="750" height="1123" alt="image" src="https://github.com/user-attachments/assets/7a23ea66-259b-490b-9e2d-9cb93fb8410f" />
+
+Image below depicts Golf with Friends
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/3097598f-d1ce-4992-a499-ae3c317e5ab5" />
+
 
 ## Gameplay Features & Mechanics
 
