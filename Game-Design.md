@@ -1,7 +1,7 @@
 ## Overview
 
 ### Game Concepts
-`Mention both Formal and Dramatic Elements abstractly.`
+Hot Shot will be a casual 2D mini golf game in which the golfer will put the ball into each hole with the least amount of shots possible. As the player progresses through the levels each world brings new challenges with their environments, each harder than the last. Hot Shot will be a mix between minimalist and pixelated art design.
 
 ### Genre
 Hot Shot primarily falls into the genres of sports, arcade, casual, and puzzle. It is a low-stakes mini golf game that can be played in short bursts, and it encourages the player to think about the best way to use the limited number of strokes given to them to complete each level. The player also has to be able to execute these strategies correctly, which asks more of them than simply knowing the best strategy available.
