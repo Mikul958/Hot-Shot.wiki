@@ -4,11 +4,9 @@
 `Mention both Formal and Dramatic Elements abstractly.`
 
 ### Genre
-`<insert game name>` primarily falls into the genres of sports, arcade, casual, and puzzle. It is a low-stakes mini golf game that can be played in short bursts, and it encourages the player to think about the best way to use the limited number of strokes given to them to complete each level. The player also has to be able to execute these strategies correctly, which asks more of them than simply knowing the best strategy available.
+Hot Shot primarily falls into the genres of sports, arcade, casual, and puzzle. It is a low-stakes mini golf game that can be played in short bursts, and it encourages the player to think about the best way to use the limited number of strokes given to them to complete each level. The player also has to be able to execute these strategies correctly, which asks more of them than simply knowing the best strategy available.
 
-`Find related games. Describe how the games mentioned relate. Include images of related games and reference them in the text.`
-golf with your friends, webkinz mini golf, gamepigeon?
-A closely related game would be Mini Golf a messaging mobile mini game under Game Pidgeon. 'game name' would follow a similar structure and game loop of Game Pidgeon's Mini Golf but we plan on fleshing out the game components and visual design to bring a more playful and entertaining environment more so matching the level of Golf with Friends. Golf with Friends is a 3D mini golf game with much more customization and game loop features which we hope to bring into a 2D environment. 
+A closely related game would be Mini Golf a messaging mobile mini game under Game Pidgeon. Hot Shot would follow a similar structure and game loop of Game Pidgeon's Mini Golf but we plan on fleshing out the game components and visual design to bring a more playful and entertaining environment more so matching the level of Golf with Friends. Golf with Friends is a 3D mini golf game with much more customization and game loop features which we hope to bring into a 2D environment. 
 
 Image below depicts Game Pidgeon's Mini Golf
 <img width="750" height="500" alt="image" src="https://github.com/user-attachments/assets/7a23ea66-259b-490b-9e2d-9cb93fb8410f" />
