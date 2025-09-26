@@ -1,3 +1,2 @@
-## Hot Shot
-### M&N
-#### Michael Pikula and Nolan Lamb
+### **Hot Shot!** by M&N
+Created by Michael Pikula and Nolan Lamb
